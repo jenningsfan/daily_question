@@ -6,7 +6,7 @@ For each topic (Mechanics, Discrete) and year it:
   1. downloads the question paper (QP) and mark scheme (MS) PDFs (cached in ./pdfs),
   2. finds where each numbered question starts,
   3. crops every question (and its mark scheme rows) into a PNG,
-  4. writes site/questions.json, which the website reads.
+  4. writes questions.json and question images beside index.html.
 
 Install once:   pip install pdfplumber pypdfium2 pillow numpy
 Run:            python split_papers.py --debug     (first run: check the debug/ images)
@@ -277,7 +277,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--years", default="2019-2025", help="e.g. 2019-2025 or 2019,2022 (default 2019-2025)")
     ap.add_argument("--topics", default="mechanics,discrete")
-    ap.add_argument("--out", default="site", help="folder that holds index.html (default: site)")
+    ap.add_argument("--out", default=".", help="folder that holds index.html (default: current folder)")
     ap.add_argument("--cache", default="pdfs", help="where downloaded PDFs are kept")
     ap.add_argument("--zoom", type=float, default=2.0, help="image sharpness: 2 = 144 dpi")
     ap.add_argument("--debug", action="store_true", help="save annotated pages to debug/ to check detection")

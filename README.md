@@ -11,7 +11,7 @@ You need Python 3.9+.
     python split_papers.py --debug
 
 This downloads each paper and mark scheme into `pdfs/`, cuts them into one image per question, and writes
-`site/questions.json` plus `site/q/...` and `site/ms/...`.
+`questions.json` plus `q/...` and `ms/...` beside `index.html`.
 
 **Check the `debug/` folder on the first run.** Each image is a page with red lines where it thinks a question
 starts, green lines where it crops, and a blue box showing where it looks for question numbers.
@@ -19,11 +19,11 @@ The script prints the number of questions found per paper, so any paper with an 
 
 ## 2. View it
 
-    cd site
     python3 -m http.server 8000
 
-Open http://localhost:8000. To put it online, upload the whole `site` folder to any static host
-(GitHub Pages, Netlify, Cloudflare Pages). Note the questions are AQA's copyright, so a private or
+Open http://localhost:8000. To publish with GitHub Pages, push these root-level files and folders,
+then select your branch and `/(root)` under **Settings → Pages**. For Netlify or Cloudflare Pages,
+deploy the repository root. Note the questions are AQA's copyright, so a private or
 password-protected host is the safer choice.
 
 ## If a paper splits badly

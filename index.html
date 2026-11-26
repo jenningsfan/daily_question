@@ -315,7 +315,7 @@
     $("main").replaceChildren(el("div", { class: "notice" }, [
       el("h2", { text: "The question list could not be loaded" }),
       el("p", { text: "If you opened this file straight from your computer, browsers block it from reading questions.json. Start a small local server instead:" }),
-      el("p", {}, el("code", { text: "cd site && python3 -m http.server 8000" })),
+      el("p", {}, el("code", { text: "python -m http.server 8000" })),
       el("p", { text: "then open http://localhost:8000. If questions.json does not exist yet, run split_papers.py first." })
     ]));
   }
