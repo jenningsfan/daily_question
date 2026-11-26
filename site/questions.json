@@ -1,0 +1,2223 @@
+{
+ "generated": "2026-11-26",
+ "topics": {
+  "mechanics": {
+   "label": "Mechanics",
+   "questions": [
+    {
+     "id": "mechanics-2019-q1",
+     "year": 2019,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2019_q01.png",
+     "qSize": [
+      1191,
+      354
+     ],
+     "ms": "ms/mechanics/2019_q01.png",
+     "msSize": [
+      1191,
+      200
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q2",
+     "year": 2019,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2019_q02.png",
+     "qSize": [
+      1191,
+      1003
+     ],
+     "ms": "ms/mechanics/2019_q02.png",
+     "msSize": [
+      1191,
+      222
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q3",
+     "year": 2019,
+     "number": 3,
+     "marks": 3,
+     "q": "q/mechanics/2019_q03.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2019_q03.png",
+     "msSize": [
+      1191,
+      556
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q4",
+     "year": 2019,
+     "number": 4,
+     "marks": 8,
+     "q": "q/mechanics/2019_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2019_q04.png",
+     "msSize": [
+      1191,
+      1091
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q5",
+     "year": 2019,
+     "number": 5,
+     "marks": 11,
+     "q": "q/mechanics/2019_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2019_q05.png",
+     "msSize": [
+      1191,
+      1604
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q6",
+     "year": 2019,
+     "number": 6,
+     "marks": 6,
+     "q": "q/mechanics/2019_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2019_q06.png",
+     "msSize": [
+      1191,
+      66
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q7",
+     "year": 2019,
+     "number": 7,
+     "marks": 9,
+     "q": "q/mechanics/2019_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2019_q07.png",
+     "msSize": [
+      1191,
+      2016
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2019-q8",
+     "year": 2019,
+     "number": 8,
+     "marks": 11,
+     "q": "q/mechanics/2019_q08.png",
+     "qSize": [
+      1191,
+      2867
+     ],
+     "ms": "ms/mechanics/2019_q08.png",
+     "msSize": [
+      1191,
+      635
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202019%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q1",
+     "year": 2020,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2020_q01.png",
+     "qSize": [
+      1191,
+      608
+     ],
+     "ms": "ms/mechanics/2020_q01.png",
+     "msSize": [
+      1191,
+      200
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q2",
+     "year": 2020,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2020_q02.png",
+     "qSize": [
+      1191,
+      749
+     ],
+     "ms": "ms/mechanics/2020_q02.png",
+     "msSize": [
+      1191,
+      317
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q3",
+     "year": 2020,
+     "number": 3,
+     "marks": 2,
+     "q": "q/mechanics/2020_q03.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2020_q03.png",
+     "msSize": [
+      1191,
+      345
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q4",
+     "year": 2020,
+     "number": 4,
+     "marks": 8,
+     "q": "q/mechanics/2020_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2020_q04.png",
+     "msSize": [
+      1191,
+      1134
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q5",
+     "year": 2020,
+     "number": 5,
+     "marks": 13,
+     "q": "q/mechanics/2020_q05.png",
+     "qSize": [
+      1191,
+      5902
+     ],
+     "ms": "ms/mechanics/2020_q05.png",
+     "msSize": [
+      1191,
+      1779
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q6",
+     "year": 2020,
+     "number": 6,
+     "marks": 9,
+     "q": "q/mechanics/2020_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2020_q06.png",
+     "msSize": [
+      1191,
+      1232
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q7",
+     "year": 2020,
+     "number": 7,
+     "marks": 8,
+     "q": "q/mechanics/2020_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2020_q07.png",
+     "msSize": [
+      1191,
+      1004
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2020-q8",
+     "year": 2020,
+     "number": 8,
+     "marks": 8,
+     "q": "q/mechanics/2020_q08.png",
+     "qSize": [
+      1191,
+      2874
+     ],
+     "ms": "ms/mechanics/2020_q08.png",
+     "msSize": [
+      1191,
+      1032
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202020%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q1",
+     "year": 2021,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2021_q01.png",
+     "qSize": [
+      1191,
+      1341
+     ],
+     "ms": "ms/mechanics/2021_q01.png",
+     "msSize": [
+      1191,
+      195
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q2",
+     "year": 2021,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2021_q02.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2021_q02.png",
+     "msSize": [
+      1191,
+      195
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q3",
+     "year": 2021,
+     "number": 3,
+     "marks": 3,
+     "q": "q/mechanics/2021_q03.png",
+     "qSize": [
+      1191,
+      1498
+     ],
+     "ms": "ms/mechanics/2021_q03.png",
+     "msSize": [
+      1191,
+      578
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q4",
+     "year": 2021,
+     "number": 4,
+     "marks": 4,
+     "q": "q/mechanics/2021_q04.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2021_q04.png",
+     "msSize": [
+      1191,
+      854
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q5",
+     "year": 2021,
+     "number": 5,
+     "marks": 7,
+     "q": "q/mechanics/2021_q05.png",
+     "qSize": [
+      1191,
+      4441
+     ],
+     "ms": "ms/mechanics/2021_q05.png",
+     "msSize": [
+      1191,
+      1464
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q6",
+     "year": 2021,
+     "number": 6,
+     "marks": 4,
+     "q": "q/mechanics/2021_q06.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2021_q06.png",
+     "msSize": [
+      1191,
+      735
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q7",
+     "year": 2021,
+     "number": 7,
+     "marks": 9,
+     "q": "q/mechanics/2021_q07.png",
+     "qSize": [
+      1191,
+      5902
+     ],
+     "ms": "ms/mechanics/2021_q07.png",
+     "msSize": [
+      1191,
+      1506
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q8",
+     "year": 2021,
+     "number": 8,
+     "marks": 11,
+     "q": "q/mechanics/2021_q08.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2021_q08.png",
+     "msSize": [
+      1191,
+      1812
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2021-q9",
+     "year": 2021,
+     "number": 9,
+     "marks": 10,
+     "q": "q/mechanics/2021_q09.png",
+     "qSize": [
+      1191,
+      2880
+     ],
+     "ms": "ms/mechanics/2021_q09.png",
+     "msSize": [
+      1191,
+      861
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202021%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q1",
+     "year": 2022,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2022_q01.png",
+     "qSize": [
+      1191,
+      690
+     ],
+     "ms": "ms/mechanics/2022_q01.png",
+     "msSize": [
+      1191,
+      179
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q2",
+     "year": 2022,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2022_q02.png",
+     "qSize": [
+      1191,
+      641
+     ],
+     "ms": "ms/mechanics/2022_q02.png",
+     "msSize": [
+      1191,
+      175
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q3",
+     "year": 2022,
+     "number": 3,
+     "marks": 1,
+     "q": "q/mechanics/2022_q03.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/mechanics/2022_q03.png",
+     "msSize": [
+      1191,
+      323
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q4",
+     "year": 2022,
+     "number": 4,
+     "marks": 5,
+     "q": "q/mechanics/2022_q04.png",
+     "qSize": [
+      1191,
+      1498
+     ],
+     "ms": "ms/mechanics/2022_q04.png",
+     "msSize": [
+      1191,
+      950
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q5",
+     "year": 2022,
+     "number": 5,
+     "marks": 4,
+     "q": "q/mechanics/2022_q05.png",
+     "qSize": [
+      1191,
+      1325
+     ],
+     "ms": "ms/mechanics/2022_q05.png",
+     "msSize": [
+      1191,
+      975
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q6",
+     "year": 2022,
+     "number": 6,
+     "marks": 7,
+     "q": "q/mechanics/2022_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2022_q06.png",
+     "msSize": [
+      1191,
+      1761
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q7",
+     "year": 2022,
+     "number": 7,
+     "marks": 11,
+     "q": "q/mechanics/2022_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2022_q07.png",
+     "msSize": [
+      1191,
+      2781
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q8",
+     "year": 2022,
+     "number": 8,
+     "marks": 8,
+     "q": "q/mechanics/2022_q08.png",
+     "qSize": [
+      1191,
+      4314
+     ],
+     "ms": "ms/mechanics/2022_q08.png",
+     "msSize": [
+      1191,
+      1827
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2022-q9",
+     "year": 2022,
+     "number": 9,
+     "marks": 12,
+     "q": "q/mechanics/2022_q09.png",
+     "qSize": [
+      1191,
+      6849
+     ],
+     "ms": "ms/mechanics/2022_q09.png",
+     "msSize": [
+      1191,
+      1129
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202022%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q1",
+     "year": 2023,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2023_q01.png",
+     "qSize": [
+      1191,
+      276
+     ],
+     "ms": "ms/mechanics/2023_q01.png",
+     "msSize": [
+      1191,
+      202
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q2",
+     "year": 2023,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2023_q02.png",
+     "qSize": [
+      1191,
+      1080
+     ],
+     "ms": "ms/mechanics/2023_q02.png",
+     "msSize": [
+      1191,
+      198
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q3",
+     "year": 2023,
+     "number": 3,
+     "marks": 1,
+     "q": "q/mechanics/2023_q03.png",
+     "qSize": [
+      1191,
+      797
+     ],
+     "ms": "ms/mechanics/2023_q03.png",
+     "msSize": [
+      1191,
+      198
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q4",
+     "year": 2023,
+     "number": 4,
+     "marks": 2,
+     "q": "q/mechanics/2023_q04.png",
+     "qSize": [
+      1191,
+      694
+     ],
+     "ms": "ms/mechanics/2023_q04.png",
+     "msSize": [
+      1191,
+      517
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q5",
+     "year": 2023,
+     "number": 5,
+     "marks": 7,
+     "q": "q/mechanics/2023_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2023_q05.png",
+     "msSize": [
+      1191,
+      1439
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q6",
+     "year": 2023,
+     "number": 6,
+     "marks": 12,
+     "q": "q/mechanics/2023_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2023_q06.png",
+     "msSize": [
+      1191,
+      2266
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q7",
+     "year": 2023,
+     "number": 7,
+     "marks": 13,
+     "q": "q/mechanics/2023_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/mechanics/2023_q07.png",
+     "msSize": [
+      1191,
+      2331
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2023-q8",
+     "year": 2023,
+     "number": 8,
+     "marks": 13,
+     "q": "q/mechanics/2023_q08.png",
+     "qSize": [
+      1191,
+      3890
+     ],
+     "ms": "ms/mechanics/2023_q08.png",
+     "msSize": [
+      1191,
+      1305
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202023%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q1",
+     "year": 2024,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2024_q01.png",
+     "qSize": [
+      1191,
+      464
+     ],
+     "ms": "ms/mechanics/2024_q01.png",
+     "msSize": [
+      1191,
+      174
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q2",
+     "year": 2024,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2024_q02.png",
+     "qSize": [
+      1191,
+      955
+     ],
+     "ms": "ms/mechanics/2024_q02.png",
+     "msSize": [
+      1191,
+      172
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q3",
+     "year": 2024,
+     "number": 3,
+     "marks": 1,
+     "q": "q/mechanics/2024_q03.png",
+     "qSize": [
+      1191,
+      1459
+     ],
+     "ms": "ms/mechanics/2024_q03.png",
+     "msSize": [
+      1191,
+      174
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q4",
+     "year": 2024,
+     "number": 4,
+     "marks": 5,
+     "q": "q/mechanics/2024_q04.png",
+     "qSize": [
+      1191,
+      1498
+     ],
+     "ms": "ms/mechanics/2024_q04.png",
+     "msSize": [
+      1191,
+      519
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q5",
+     "year": 2024,
+     "number": 5,
+     "marks": 4,
+     "q": "q/mechanics/2024_q05.png",
+     "qSize": [
+      1191,
+      1498
+     ],
+     "ms": "ms/mechanics/2024_q05.png",
+     "msSize": [
+      1191,
+      1304
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q6",
+     "year": 2024,
+     "number": 6,
+     "marks": 10,
+     "q": "q/mechanics/2024_q06.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/mechanics/2024_q06.png",
+     "msSize": [
+      1191,
+      3089
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q7",
+     "year": 2024,
+     "number": 7,
+     "marks": 10,
+     "q": "q/mechanics/2024_q07.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": "ms/mechanics/2024_q07.png",
+     "msSize": [
+      1191,
+      1409
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q8",
+     "year": 2024,
+     "number": 8,
+     "marks": 10,
+     "q": "q/mechanics/2024_q08.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": "ms/mechanics/2024_q08.png",
+     "msSize": [
+      1191,
+      1140
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2024-q9",
+     "year": 2024,
+     "number": 9,
+     "marks": 8,
+     "q": "q/mechanics/2024_q09.png",
+     "qSize": [
+      1191,
+      2831
+     ],
+     "ms": "ms/mechanics/2024_q09.png",
+     "msSize": [
+      1191,
+      1224
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202024%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q1",
+     "year": 2025,
+     "number": 1,
+     "marks": 1,
+     "q": "q/mechanics/2025_q01.png",
+     "qSize": [
+      1191,
+      1404
+     ],
+     "ms": "ms/mechanics/2025_q01.png",
+     "msSize": [
+      1191,
+      173
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q2",
+     "year": 2025,
+     "number": 2,
+     "marks": 1,
+     "q": "q/mechanics/2025_q02.png",
+     "qSize": [
+      1191,
+      1459
+     ],
+     "ms": "ms/mechanics/2025_q02.png",
+     "msSize": [
+      1191,
+      173
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q3",
+     "year": 2025,
+     "number": 3,
+     "marks": 1,
+     "q": "q/mechanics/2025_q03.png",
+     "qSize": [
+      1191,
+      1457
+     ],
+     "ms": "ms/mechanics/2025_q03.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q4",
+     "year": 2025,
+     "number": 4,
+     "marks": 3,
+     "q": "q/mechanics/2025_q04.png",
+     "qSize": [
+      1191,
+      1498
+     ],
+     "ms": "ms/mechanics/2025_q04.png",
+     "msSize": [
+      1191,
+      829
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q5",
+     "year": 2025,
+     "number": 5,
+     "marks": 6,
+     "q": "q/mechanics/2025_q05.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": "ms/mechanics/2025_q05.png",
+     "msSize": [
+      1191,
+      1466
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q6",
+     "year": 2025,
+     "number": 6,
+     "marks": 3,
+     "q": "q/mechanics/2025_q06.png",
+     "qSize": [
+      1191,
+      1531
+     ],
+     "ms": "ms/mechanics/2025_q06.png",
+     "msSize": [
+      1191,
+      480
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q7",
+     "year": 2025,
+     "number": 7,
+     "marks": 3,
+     "q": "q/mechanics/2025_q07.png",
+     "qSize": [
+      1191,
+      1425
+     ],
+     "ms": "ms/mechanics/2025_q07.png",
+     "msSize": [
+      1191,
+      600
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q8",
+     "year": 2025,
+     "number": 8,
+     "marks": 6,
+     "q": "q/mechanics/2025_q08.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": "ms/mechanics/2025_q08.png",
+     "msSize": [
+      1191,
+      1174
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q9",
+     "year": 2025,
+     "number": 9,
+     "marks": 8,
+     "q": "q/mechanics/2025_q09.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": "ms/mechanics/2025_q09.png",
+     "msSize": [
+      1191,
+      1464
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q10",
+     "year": 2025,
+     "number": 10,
+     "marks": 8,
+     "q": "q/mechanics/2025_q10.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/mechanics/2025_q10.png",
+     "msSize": [
+      1191,
+      1464
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    },
+    {
+     "id": "mechanics-2025-q11",
+     "year": 2025,
+     "number": 11,
+     "marks": 10,
+     "q": "q/mechanics/2025_q11.png",
+     "qSize": [
+      1191,
+      2858
+     ],
+     "ms": "ms/mechanics/2025_q11.png",
+     "msSize": [
+      1191,
+      1312
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Mechanics/June%202025%20MS.pdf"
+    }
+   ]
+  },
+  "discrete": {
+   "label": "Discrete",
+   "questions": [
+    {
+     "id": "discrete-2019-q1",
+     "year": 2019,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2019_q01.png",
+     "qSize": [
+      1191,
+      667
+     ],
+     "ms": "ms/discrete/2019_q01.png",
+     "msSize": [
+      1191,
+      266
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q2",
+     "year": 2019,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2019_q02.png",
+     "qSize": [
+      1191,
+      690
+     ],
+     "ms": "ms/discrete/2019_q02.png",
+     "msSize": [
+      1191,
+      293
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q3",
+     "year": 2019,
+     "number": 3,
+     "marks": 4,
+     "q": "q/discrete/2019_q03.png",
+     "qSize": [
+      1191,
+      1279
+     ],
+     "ms": "ms/discrete/2019_q03.png",
+     "msSize": [
+      1191,
+      1009
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q4",
+     "year": 2019,
+     "number": 4,
+     "marks": 6,
+     "q": "q/discrete/2019_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2019_q04.png",
+     "msSize": [
+      1191,
+      1171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q5",
+     "year": 2019,
+     "number": 5,
+     "marks": 12,
+     "q": "q/discrete/2019_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q6",
+     "year": 2019,
+     "number": 6,
+     "marks": 6,
+     "q": "q/discrete/2019_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q7",
+     "year": 2019,
+     "number": 7,
+     "marks": 10,
+     "q": "q/discrete/2019_q07.png",
+     "qSize": [
+      1191,
+      5902
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2019-q8",
+     "year": 2019,
+     "number": 8,
+     "marks": 10,
+     "q": "q/discrete/2019_q08.png",
+     "qSize": [
+      1191,
+      4931
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202019%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q1",
+     "year": 2020,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2020_q01.png",
+     "qSize": [
+      1191,
+      1341
+     ],
+     "ms": "ms/discrete/2020_q01.png",
+     "msSize": [
+      1191,
+      199
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q2",
+     "year": 2020,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2020_q02.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/discrete/2020_q02.png",
+     "msSize": [
+      1191,
+      1149
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q3",
+     "year": 2020,
+     "number": 3,
+     "marks": 7,
+     "q": "q/discrete/2020_q03.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2020_q03.png",
+     "msSize": [
+      1191,
+      657
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q4",
+     "year": 2020,
+     "number": 4,
+     "marks": 6,
+     "q": "q/discrete/2020_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2020_q04.png",
+     "msSize": [
+      1191,
+      1463
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q5",
+     "year": 2020,
+     "number": 5,
+     "marks": 4,
+     "q": "q/discrete/2020_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2020_q05.png",
+     "msSize": [
+      1191,
+      1920
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q6",
+     "year": 2020,
+     "number": 6,
+     "marks": 8,
+     "q": "q/discrete/2020_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2020_q06.png",
+     "msSize": [
+      1191,
+      1303
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q7",
+     "year": 2020,
+     "number": 7,
+     "marks": 11,
+     "q": "q/discrete/2020_q07.png",
+     "qSize": [
+      1191,
+      5697
+     ],
+     "ms": "ms/discrete/2020_q07.png",
+     "msSize": [
+      1191,
+      4344
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2020-q8",
+     "year": 2020,
+     "number": 8,
+     "marks": 12,
+     "q": "q/discrete/2020_q08.png",
+     "qSize": [
+      1191,
+      4201
+     ],
+     "ms": "ms/discrete/2020_q08.png",
+     "msSize": [
+      1191,
+      816
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202020%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q1",
+     "year": 2021,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2021_q01.png",
+     "qSize": [
+      1191,
+      1341
+     ],
+     "ms": "ms/discrete/2021_q01.png",
+     "msSize": [
+      1191,
+      209
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q2",
+     "year": 2021,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2021_q02.png",
+     "qSize": [
+      1191,
+      1476
+     ],
+     "ms": "ms/discrete/2021_q02.png",
+     "msSize": [
+      1191,
+      1066
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q3",
+     "year": 2021,
+     "number": 3,
+     "marks": 8,
+     "q": "q/discrete/2021_q03.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2021_q03.png",
+     "msSize": [
+      1191,
+      1166
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q4",
+     "year": 2021,
+     "number": 4,
+     "marks": 7,
+     "q": "q/discrete/2021_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2021_q04.png",
+     "msSize": [
+      1191,
+      1463
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q5",
+     "year": 2021,
+     "number": 5,
+     "marks": 11,
+     "q": "q/discrete/2021_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2021_q05.png",
+     "msSize": [
+      1191,
+      2911
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q6",
+     "year": 2021,
+     "number": 6,
+     "marks": 8,
+     "q": "q/discrete/2021_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2021_q06.png",
+     "msSize": [
+      1191,
+      1463
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2021-q7",
+     "year": 2021,
+     "number": 7,
+     "marks": 14,
+     "q": "q/discrete/2021_q07.png",
+     "qSize": [
+      1191,
+      5242
+     ],
+     "ms": "ms/discrete/2021_q07.png",
+     "msSize": [
+      1191,
+      686
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202021%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q1",
+     "year": 2022,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2022_q01.png",
+     "qSize": [
+      1191,
+      587
+     ],
+     "ms": "ms/discrete/2022_q01.png",
+     "msSize": [
+      1191,
+      200
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q2",
+     "year": 2022,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2022_q02.png",
+     "qSize": [
+      1191,
+      748
+     ],
+     "ms": "ms/discrete/2022_q02.png",
+     "msSize": [
+      1191,
+      200
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q3",
+     "year": 2022,
+     "number": 3,
+     "marks": 1,
+     "q": "q/discrete/2022_q03.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q03.png",
+     "msSize": [
+      1191,
+      669
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q4",
+     "year": 2022,
+     "number": 4,
+     "marks": 6,
+     "q": "q/discrete/2022_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q04.png",
+     "msSize": [
+      1191,
+      1464
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q5",
+     "year": 2022,
+     "number": 5,
+     "marks": 6,
+     "q": "q/discrete/2022_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q05.png",
+     "msSize": [
+      1191,
+      2715
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q6",
+     "year": 2022,
+     "number": 6,
+     "marks": 6,
+     "q": "q/discrete/2022_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q06.png",
+     "msSize": [
+      1191,
+      554
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q7",
+     "year": 2022,
+     "number": 7,
+     "marks": 8,
+     "q": "q/discrete/2022_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q07.png",
+     "msSize": [
+      1191,
+      2287
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q8",
+     "year": 2022,
+     "number": 8,
+     "marks": 10,
+     "q": "q/discrete/2022_q08.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q08.png",
+     "msSize": [
+      1191,
+      3578
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q9",
+     "year": 2022,
+     "number": 9,
+     "marks": 6,
+     "q": "q/discrete/2022_q09.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2022_q09.png",
+     "msSize": [
+      1191,
+      1139
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2022-q10",
+     "year": 2022,
+     "number": 10,
+     "marks": 5,
+     "q": "q/discrete/2022_q10.png",
+     "qSize": [
+      1191,
+      1993
+     ],
+     "ms": "ms/discrete/2022_q10.png",
+     "msSize": [
+      1191,
+      880
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202022%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q1",
+     "year": 2023,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2023_q01.png",
+     "qSize": [
+      1191,
+      588
+     ],
+     "ms": "ms/discrete/2023_q01.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q2",
+     "year": 2023,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2023_q02.png",
+     "qSize": [
+      1191,
+      769
+     ],
+     "ms": "ms/discrete/2023_q02.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q3",
+     "year": 2023,
+     "number": 3,
+     "marks": 1,
+     "q": "q/discrete/2023_q03.png",
+     "qSize": [
+      1191,
+      1270
+     ],
+     "ms": "ms/discrete/2023_q03.png",
+     "msSize": [
+      1191,
+      324
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q4",
+     "year": 2023,
+     "number": 4,
+     "marks": 5,
+     "q": "q/discrete/2023_q04.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2023_q04.png",
+     "msSize": [
+      1191,
+      1261
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q5",
+     "year": 2023,
+     "number": 5,
+     "marks": 8,
+     "q": "q/discrete/2023_q05.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2023_q05.png",
+     "msSize": [
+      1191,
+      2522
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q6",
+     "year": 2023,
+     "number": 6,
+     "marks": 8,
+     "q": "q/discrete/2023_q06.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2023_q06.png",
+     "msSize": [
+      1191,
+      2783
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q7",
+     "year": 2023,
+     "number": 7,
+     "marks": 8,
+     "q": "q/discrete/2023_q07.png",
+     "qSize": [
+      1191,
+      2959
+     ],
+     "ms": "ms/discrete/2023_q07.png",
+     "msSize": [
+      1191,
+      2801
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q8",
+     "year": 2023,
+     "number": 8,
+     "marks": 9,
+     "q": "q/discrete/2023_q08.png",
+     "qSize": [
+      1191,
+      2804
+     ],
+     "ms": "ms/discrete/2023_q08.png",
+     "msSize": [
+      1191,
+      3086
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2023-q9",
+     "year": 2023,
+     "number": 9,
+     "marks": 9,
+     "q": "q/discrete/2023_q09.png",
+     "qSize": [
+      1191,
+      2855
+     ],
+     "ms": "ms/discrete/2023_q09.png",
+     "msSize": [
+      1191,
+      465
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202023%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q1",
+     "year": 2024,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2024_q01.png",
+     "qSize": [
+      1191,
+      506
+     ],
+     "ms": "ms/discrete/2024_q01.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q2",
+     "year": 2024,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2024_q02.png",
+     "qSize": [
+      1191,
+      912
+     ],
+     "ms": "ms/discrete/2024_q02.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q3",
+     "year": 2024,
+     "number": 3,
+     "marks": 1,
+     "q": "q/discrete/2024_q03.png",
+     "qSize": [
+      1191,
+      1459
+     ],
+     "ms": "ms/discrete/2024_q03.png",
+     "msSize": [
+      1191,
+      317
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q4",
+     "year": 2024,
+     "number": 4,
+     "marks": 4,
+     "q": "q/discrete/2024_q04.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2024_q04.png",
+     "msSize": [
+      1191,
+      1558
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q5",
+     "year": 2024,
+     "number": 5,
+     "marks": 4,
+     "q": "q/discrete/2024_q05.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2024_q05.png",
+     "msSize": [
+      1191,
+      448
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q6",
+     "year": 2024,
+     "number": 6,
+     "marks": 6,
+     "q": "q/discrete/2024_q06.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2024_q06.png",
+     "msSize": [
+      1191,
+      1464
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q7",
+     "year": 2024,
+     "number": 7,
+     "marks": 12,
+     "q": "q/discrete/2024_q07.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2024_q07.png",
+     "msSize": [
+      1191,
+      2912
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q8",
+     "year": 2024,
+     "number": 8,
+     "marks": 8,
+     "q": "q/discrete/2024_q08.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2024_q08.png",
+     "msSize": [
+      1191,
+      2073
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q9",
+     "year": 2024,
+     "number": 9,
+     "marks": 6,
+     "q": "q/discrete/2024_q09.png",
+     "qSize": [
+      1191,
+      5867
+     ],
+     "ms": "ms/discrete/2024_q09.png",
+     "msSize": [
+      1191,
+      2151
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2024-q10",
+     "year": 2024,
+     "number": 10,
+     "marks": 7,
+     "q": "q/discrete/2024_q10.png",
+     "qSize": [
+      1191,
+      2812
+     ],
+     "ms": "ms/discrete/2024_q10.png",
+     "msSize": [
+      1191,
+      1067
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202024%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q1",
+     "year": 2025,
+     "number": 1,
+     "marks": 1,
+     "q": "q/discrete/2025_q01.png",
+     "qSize": [
+      1191,
+      1403
+     ],
+     "ms": "ms/discrete/2025_q01.png",
+     "msSize": [
+      1191,
+      171
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q2",
+     "year": 2025,
+     "number": 2,
+     "marks": 1,
+     "q": "q/discrete/2025_q02.png",
+     "qSize": [
+      1191,
+      1460
+     ],
+     "ms": "ms/discrete/2025_q02.png",
+     "msSize": [
+      1191,
+      289
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q3",
+     "year": 2025,
+     "number": 3,
+     "marks": 1,
+     "q": "q/discrete/2025_q03.png",
+     "qSize": [
+      1191,
+      1497
+     ],
+     "ms": "ms/discrete/2025_q03.png",
+     "msSize": [
+      1191,
+      435
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q4",
+     "year": 2025,
+     "number": 4,
+     "marks": 5,
+     "q": "q/discrete/2025_q04.png",
+     "qSize": [
+      1191,
+      1459
+     ],
+     "ms": "ms/discrete/2025_q04.png",
+     "msSize": [
+      1191,
+      2480
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q5",
+     "year": 2025,
+     "number": 5,
+     "marks": 6,
+     "q": "q/discrete/2025_q05.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2025_q05.png",
+     "msSize": [
+      1191,
+      1463
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q6",
+     "year": 2025,
+     "number": 6,
+     "marks": 6,
+     "q": "q/discrete/2025_q06.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": "ms/discrete/2025_q06.png",
+     "msSize": [
+      1191,
+      1258
+     ],
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q7",
+     "year": 2025,
+     "number": 7,
+     "marks": 6,
+     "q": "q/discrete/2025_q07.png",
+     "qSize": [
+      1191,
+      2942
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q8",
+     "year": 2025,
+     "number": 8,
+     "marks": 10,
+     "q": "q/discrete/2025_q08.png",
+     "qSize": [
+      1191,
+      2941
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q9",
+     "year": 2025,
+     "number": 9,
+     "marks": 9,
+     "q": "q/discrete/2025_q09.png",
+     "qSize": [
+      1191,
+      5870
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    },
+    {
+     "id": "discrete-2025-q10",
+     "year": 2025,
+     "number": 10,
+     "marks": 5,
+     "q": "q/discrete/2025_q10.png",
+     "qSize": [
+      1191,
+      2702
+     ],
+     "ms": null,
+     "msSize": null,
+     "paperUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20QP.pdf",
+     "msUrl": "https://papers.shumph.uk/papers/Further%20Maths/3%20-%20Discrete/June%202025%20MS.pdf"
+    }
+   ]
+  }
+ }
+}
